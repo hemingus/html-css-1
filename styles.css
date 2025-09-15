@@ -2,12 +2,28 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+}
+
+.nice-colors {
     --header--background: rgb(53, 41, 53);
-    --header--text: rgb(123, 187, 125);
+    --header--text: #FFFFFF;
     --background--primary: rgb(83, 65, 90);
     --background--secondary: rgb(52, 67, 68);
     --main--text: silver;
     --footer--background: rgb(105, 3, 69);
+}
+
+.bad-colors {
+    --header--background: rgb(68, 255, 0);
+    --header--text: #ff5e00;
+    --background--primary: rgb(0, 255, 238);
+    --background--secondary: rgb(255, 0, 153);
+    --main--text: rgb(0, 255, 94);
+    --footer--background: rgb(157, 255, 0);
 }
 
 body {
@@ -17,9 +33,15 @@ body {
     background: var(--background--primary);
     text-align: center;
     margin-bottom: 30px;
+    width: 100%;
+    min-height: 100svh;
 }
 
-.header {   
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     padding: 20px;
     text-align: center;
 }
@@ -29,6 +51,13 @@ body {
     background: var(--header--background);
     padding: 20px;
     border-radius: 20px;
+}
+
+.header button {
+    font-weight: 900;
+    padding: 10px 20px;
+    border-radius: 50%;
+    background: linear-gradient(var(--main--text), var(--header--text));
 }
 
 .header img {
@@ -45,11 +74,11 @@ main {
     grid-template-columns: repeat(auto-fit, minmax(300px, max-content));
     justify-content: center;
     gap: 50px;
-    padding: 50px 0 50px 0;
+    padding: 50px 5svw 50px 5svw;
 }
 
 main h3 {
-    color: var(--main--text);
+    color: var(--header--text);
 }
 
 .center-element {
@@ -71,8 +100,6 @@ section {
     justify-content: center;
     align-items: center;
     text-align: center;
-    width: 400px;
-    height: 400px;
     gap: 20px;
     background: var(--background--primary);
     padding: 40px;
