@@ -53,11 +53,17 @@ body {
     border-radius: 20px;
 }
 
-.header button {
+#theme-change-button {
+    min-width: 300px;
     font-weight: 900;
     padding: 10px 20px;
-    border-radius: 50%;
+    border-radius: 5px;
     background: linear-gradient(var(--main--text), var(--header--text));
+}
+
+#theme-change-button:hover {
+    background: var(--background--secondary);
+    color: var(--main--text);
 }
 
 .header img {

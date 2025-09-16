@@ -1,5 +1,5 @@
 const body = document.body;
-const button = document.getElementById("color-changer");
+const button = document.getElementById("theme-change-button");
 
 button.addEventListener("click", () => {
     body.classList.toggle("nice-colors");
